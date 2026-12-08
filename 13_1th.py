@@ -24,7 +24,7 @@ while True:
     for i in range(0, len(inStr)):
         ch = inStr[i]
         chnum = ord(ch)
-        ch2 = chr(chnum)
+        ch2 = chr(chnum + secu)
         outStr = outStr + ch2
     outFp.write(outStr)
 
